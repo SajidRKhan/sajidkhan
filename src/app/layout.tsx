@@ -13,9 +13,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Sajid Khan | Full Stack Developer",
+  title: "Sajid Khan | Senior Full-Stack Developer & Technical Team Lead",
   description:
-    "Full Stack Developer specializing in PHP, Laravel, CodeIgniter, SaaS applications, APIs and business software.",
+    "Senior full-stack developer and technical team lead with 7+ years of experience in PHP, Laravel, CodeIgniter, MySQL, SaaS applications, APIs and business software.",
 };
 
 export default function RootLayout({

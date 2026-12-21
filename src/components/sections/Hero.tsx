@@ -1,133 +1,38 @@
-import Container from "@/components/ui/Container";
+const stack = ["PHP", "Laravel", "CodeIgniter", "MySQL", "JavaScript", "REST APIs"];
 
 export default function Hero() {
   return (
-      <section className="hero">
-        <div className="hero-glow" />
-
-        <Container>
-          <div className="hero-grid">
-            <div className="hero-content">
-              <div className="availability">
-                <span className="availability-dot">
-                  <span />
-                </span>
-
-                Available for freelance &amp; remote work
-              </div>
-
-              <p className="hero-eyebrow">SENIOR FULL-STACK DEVELOPER</p>
-
-              <h1 className="hero-title">
-                I build software
-                <br />
-                that businesses
-                <br />
-                <span>actually use.</span>
-              </h1>
-
-              <p className="hero-description">
-                I build scalable web applications, SaaS products, marketplaces,
-                APIs and automation that solve real business problems.
-              </p>
-
-              <div className="hero-actions">
-                <a href="#work" className="button button-primary">
-                  Explore my work
-                  <span aria-hidden="true">↓</span>
-                </a>
-
-                <a href="/sajid_r_khan_resume_premium_final.pdf" target="_blank" className="button button-secondary">
-                  Download résumé
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-
-            <div className="hero-visual" aria-hidden="true">
-              <div className="visual-orbit visual-orbit-one" />
-              <div className="visual-orbit visual-orbit-two" />
-
-              <div className="dashboard-card dashboard-main">
-                <div className="card-header">
-                  <div>
-                    <span className="card-label">SYSTEM OVERVIEW</span>
-                    <strong>Production</strong>
-                  </div>
-
-                  <span className="live-status">
-                    <i />
-                    Live
-                  </span>
-                </div>
-
-                <div className="metric">
-                  <span>Active users</span>
-                  <strong>12,482</strong>
-                  <small>+18.4%</small>
-                </div>
-
-                <div className="chart">
-                  <span style={{ height: "32%" }} />
-                  <span style={{ height: "48%" }} />
-                  <span style={{ height: "40%" }} />
-                  <span style={{ height: "64%" }} />
-                  <span style={{ height: "55%" }} />
-                  <span style={{ height: "79%" }} />
-                  <span style={{ height: "68%" }} />
-                  <span style={{ height: "91%" }} />
-                  <span style={{ height: "82%" }} />
-                  <span style={{ height: "100%" }} />
-                </div>
-              </div>
-
-              <div className="dashboard-card api-card">
-                <div className="api-top">
-                  <span>API REQUEST</span>
-                  <strong>200 OK</strong>
-                </div>
-
-                <code>POST /api/orders</code>
-
-                <div className="api-bottom">
-                  <span>Response time</span>
-                  <strong>142ms</strong>
-                </div>
-              </div>
-
-              <div className="dashboard-card deploy-card">
-                <div className="deploy-icon">✓</div>
-
-                <div>
-                  <span>Deployment</span>
-                  <strong>Successful</strong>
-                </div>
-              </div>
-            </div>
+    <section className="portfolio-container hero" aria-labelledby="hero-title">
+      <div className="hero-bento">
+        <div className="hero-intro panel">
+          <div className="availability"><span className="status-dot" />Available for remote &amp; contract work</div>
+          <p className="hero-name">Hello, I&apos;m Sajid Khan.</p>
+          <h1 id="hero-title">Senior full-stack<br className="desktop-break" /> developer<span>.</span><br /><em>Technical team lead.</em></h1>
+          <p className="hero-description">I build reliable web applications, SaaS products, marketplaces and APIs — and lead teams that turn complex business requirements into practical software.</p>
+          <div className="hero-actions">
+            <a className="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a className="button button-secondary" href="/sajid_r_khan_resume_premium_final.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
           </div>
-
-          <div className="hero-stats">
-            <div>
-              <strong>40+</strong>
-              <span>Projects</span>
-            </div>
-
-            <div>
-              <strong>7+</strong>
-              <span>Years Experience</span>
-            </div>
-
-            <div>
-              <strong>30+</strong>
-              <span>Clients</span>
-            </div>
-
-            <div className="hero-stack">
-              <span>CORE STACK</span>
-              <p>PHP · Laravel · CodeIgniter · MySQL · JavaScript</p>
-            </div>
+        </div>
+        <div className="hero-achievements">
+          <div className="panel achievement experience-metric">
+            <span className="tile-label">Professional experience</span>
+            <strong>7<span>+</span></strong>
+            <span>Years building software</span>
           </div>
-        </Container>
-      </section>
+          <div className="panel achievement team-metric">
+            <span className="tile-label">Team leadership</span>
+            <div className="team-visual" aria-hidden="true">{[0,1,2,3,4].map(i => <i key={i} />)}</div>
+            <strong>5 developers</strong>
+            <span>Led at YNAPS</span>
+          </div>
+          <div className="panel stack-tile">
+            <div className="tile-label">Core technologies</div>
+            <div className="tag-list">{stack.map(tech => <span key={tech}>{tech}</span>)}</div>
+            <div className="stack-footer"><span>Karachi, Pakistan</span><span className="muted">Working globally</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
   );
 }
