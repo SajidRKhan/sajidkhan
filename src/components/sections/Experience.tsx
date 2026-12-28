@@ -5,7 +5,7 @@ export default function Experience() {
     <section className="portfolio-container page-section" id="experience">
       <div className="section-head">
         <div><p className="eyebrow">Career</p><h2>Experience that delivers.</h2></div>
-        <a className="text-link" href="/resume.pdf" target="_blank" rel="noopener noreferrer">View full résumé <span aria-hidden="true">↗</span></a>
+        <a className="text-link" href="/Sajid_Khan_CV.pdf" target="_blank" rel="noopener noreferrer">View full résumé <span aria-hidden="true">↗</span></a>
       </div>
       <div className="career-list">
         {experiences.map((experience, index) => (
