@@ -12,7 +12,7 @@ export default function About() {
       <div className="about-grid">
         <article className="panel about-intro">
           <p className="about-lead">I enjoy solving the problems behind the software.</p>
-          <p>Over seven years, I&apos;ve worked across backend architecture, databases, APIs, business logic, payments, integrations and frontend experiences. My focus is on maintainable code, practical solutions and shipping products that people can actually use.</p>
+          <p>I&apos;m a hands-on PHP team lead and senior developer with 7+ years of professional PHP experience, specializing in Laravel, CodeIgniter, MySQL and REST APIs. At YNAPS, I led five developers while staying hands-on with complex client projects. Across 40+ projects and 30+ clients, I&apos;ve delivered e-commerce applications, CMS modules, dashboards and payment integrations, with a focus on maintainable code and practical business solutions.</p>
           <a href="#experience" className="text-link">My experience <span aria-hidden="true">↘</span></a>
         </article>
         {capabilities.map(item => (

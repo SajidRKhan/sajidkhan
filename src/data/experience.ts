@@ -6,17 +6,17 @@ export const experiences = [
     location: "Remote",
     period: "Mar 2022 — Jul 2026",
     description:
-      "Led a team of five developers, overseeing task delegation, code reviews, mentoring and release coordination. Took ownership of complex client projects, resolved technical blockers and met deadlines in coordination with the project manager and client coordinator. Developed new YNAPS CMS modules, e-commerce features, dashboards, REST APIs, authentication, reporting and payment integrations.",
+      "Led a team of five developers, overseeing task delegation, code reviews, mentoring and release coordination. Took over complex client projects from team members to resolve technical blockers and meet deadlines, coordinating requirements, priorities and delivery with the project manager and client coordinator. Built new YNAPS CMS modules, e-commerce features, dashboards, REST APIs, authentication, reporting and payment integrations. Optimized SQL queries and resolved production issues.",
     stack: ["PHP", "CodeIgniter", "Laravel", "MySQL", "JavaScript", "jQuery"],
   },
   {
     number: "02",
     company: "Tamkeen International Co.",
     role: "Full-Stack Developer",
-    location: "Full-time initially; part-time remote after joining YNAPS",
+    location: "Full-time initially; part-time remote alongside YNAPS",
     period: "Jul 2020 — Sep 2024",
     description:
-      "Developed and maintained Tamkeen Stores, a Laravel e-commerce platform serving Saudi retail customers. Built features for the Tamkeen Internal Dashboard using CodeIgniter 3, MySQL and JavaScript, and maintained REST APIs for the Tamkeen Rider and Tamkeen mobile apps. Reviewed code, coordinated priorities, maintained databases and resolved application defects.",
+      "Developed and maintained Tamkeen Stores, a Laravel e-commerce platform serving Saudi retail customers. Developed features for the Tamkeen Internal Dashboard using CodeIgniter 3, MySQL and JavaScript. Built and maintained REST APIs for the Tamkeen Rider and Tamkeen mobile apps. Reviewed code, coordinated priorities, maintained databases and resolved application defects.",
     stack: ["PHP", "Laravel", "CodeIgniter 3", "MySQL", "JavaScript", "REST APIs"],
   },
   {
@@ -44,7 +44,7 @@ export const experiences = [
     company: "Nolin BPO",
     role: "Web Development Intern",
     location: "Karachi, Pakistan",
-    period: "2018 — 2019",
+    period: "Early career",
     description:
       "Assisted with PHP, MySQL and frontend development on web projects. Supported functional testing, debugging and bug fixes.",
     stack: ["PHP", "MySQL", "JavaScript", "HTML", "CSS"],
