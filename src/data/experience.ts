@@ -2,22 +2,22 @@ export const experiences = [
   {
     number: "01",
     company: "YNAPS",
-    role: "Technical Team Lead / Full Stack Developer",
+    role: "Team Lead / Full-Stack Developer",
     location: "Remote",
     period: "Mar 2022 — Jul 2026",
     description:
-      "Built and maintained custom web applications, CMS modules, e-commerce features and admin dashboards. Developed CodeIgniter workflows for authentication, reporting, file uploads, dynamic content and database-driven modules while delivering responsive user interfaces and production deployments. Led a team of five developers, coordinated development tasks, reviewed solutions and supported developers.",
+      "Led a team of five developers, overseeing task delegation, code reviews, mentoring and release coordination. Took ownership of complex client projects, resolved technical blockers and met deadlines in coordination with the project manager and client coordinator. Developed new YNAPS CMS modules, e-commerce features, dashboards, REST APIs, authentication, reporting and payment integrations.",
     stack: ["PHP", "CodeIgniter", "Laravel", "MySQL", "JavaScript", "jQuery"],
   },
   {
     number: "02",
     company: "Tamkeen International Co.",
-    role: "Full Stack Developer",
-    location: "Jeddah, Saudi Arabia",
+    role: "Full-Stack Developer",
+    location: "Full-time initially; part-time remote after joining YNAPS",
     period: "Jul 2020 — Sep 2024",
     description:
-      "Developed responsive web applications, role-based dashboards, scalable backend modules and e-commerce functionality using CodeIgniter and MySQL. Worked across testing, validation, database management, debugging and deployment. Took on team leadership responsibilities, coordinating implementation, supporting developers and resolving technical issues.",
-    stack: ["PHP", "CodeIgniter", "MySQL", "JavaScript", "jQuery", "Bootstrap"],
+      "Developed and maintained Tamkeen Stores, a Laravel e-commerce platform serving Saudi retail customers. Built features for the Tamkeen Internal Dashboard using CodeIgniter 3, MySQL and JavaScript, and maintained REST APIs for the Tamkeen Rider and Tamkeen mobile apps. Reviewed code, coordinated priorities, maintained databases and resolved application defects.",
+    stack: ["PHP", "Laravel", "CodeIgniter 3", "MySQL", "JavaScript", "REST APIs"],
   },
   {
     number: "03",
@@ -26,7 +26,7 @@ export const experiences = [
     location: "Karachi, Pakistan",
     period: "Dec 2019 — Jul 2020",
     description:
-      "Worked with designers and senior developers on frontend and backend functionality for corporate web projects. Implemented new features, supported development workflows and resolved application performance and functionality issues.",
+      "Independently delivered PHP backend features for client projects within deadlines. Collaborated with frontend developers and SQA teams to integrate interfaces, test features and resolve defects. Maintained PHP and JavaScript applications, resolving functionality and performance issues.",
     stack: ["PHP", "MySQL", "JavaScript", "jQuery", "HTML", "CSS"],
   },
   {
@@ -36,8 +36,8 @@ export const experiences = [
     location: "Karachi, Pakistan",
     period: "Feb 2019 — Dec 2019",
     description:
-      "Delivered client web projects from requirements through implementation. Worked on database architecture, website functionality, feature releases, code updates, deployments and ongoing database and application maintenance.",
-    stack: ["PHP", "MySQL", "JavaScript", "HTML", "CSS"],
+      "Built database-driven client websites and backend modules using PHP and MySQL. Delivered client projects using CodeIgniter, Laravel, JavaScript and frontend technologies. Maintained MySQL databases and existing features, fixed bugs and supported deployments.",
+    stack: ["PHP", "CodeIgniter", "Laravel", "MySQL", "JavaScript"],
   },
   {
     number: "05",
@@ -46,7 +46,7 @@ export const experiences = [
     location: "Karachi, Pakistan",
     period: "2018 — 2019",
     description:
-      "Gained hands-on experience in web development by supporting frontend and backend tasks, working with PHP, MySQL and JavaScript, fixing website issues, implementing UI updates and learning real-world development workflows in a professional environment.",
+      "Assisted with PHP, MySQL and frontend development on web projects. Supported functional testing, debugging and bug fixes.",
     stack: ["PHP", "MySQL", "JavaScript", "HTML", "CSS"],
   },
 ];

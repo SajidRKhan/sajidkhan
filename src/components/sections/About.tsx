@@ -1,6 +1,6 @@
 const capabilities = [
   { title: "Backend", description: "Scalable application logic and database architecture.", skills: ["PHP", "Laravel", "CodeIgniter", "MySQL", "REST APIs"], mark: "{ }" },
-  { title: "Frontend", description: "Responsive interfaces built for everyday use.", skills: ["JavaScript", "jQuery", "Bootstrap", "HTML", "CSS"], mark: "</>" },
+  { title: "Frontend", description: "Responsive interfaces built for everyday use. Additional project experience: React and TypeScript (basic proficiency), Vite.", skills: ["JavaScript", "jQuery", "Bootstrap", "HTML", "CSS"], mark: "</>" },
   { title: "Platforms", description: "End-to-end digital products and business workflows.", skills: ["SaaS", "Marketplaces", "WordPress", "Admin systems", "Multi-role apps"], mark: "▦" },
   { title: "Integrations", description: "Connecting software with the tools businesses need.", skills: ["Payment gateways", "Third-party APIs", "AI automation", "Webhooks", "Authentication"], mark: "↔" },
 ];

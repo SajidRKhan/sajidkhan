@@ -11,7 +11,7 @@ export default function Hero() {
           <p className="hero-description">I build reliable web applications, SaaS products, marketplaces and APIs — and lead teams that turn complex business requirements into practical software.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
-            <a className="button button-secondary" href="/sajid_r_khan_resume_premium_final.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
+            <a className="button button-secondary" href="/resume.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div className="hero-achievements">
