@@ -6,7 +6,7 @@ export const experiences = [
     location: "Remote",
     period: "Mar 2022 — Jul 2026",
     description:
-      "Led a team of five developers, overseeing task delegation, code reviews, mentoring and release coordination. Took over complex client projects from team members to resolve technical blockers and meet deadlines, coordinating requirements, priorities and delivery with the project manager and client coordinator. Built new YNAPS CMS modules, e-commerce features, dashboards, REST APIs, authentication, reporting and payment integrations. Optimized SQL queries and resolved production issues.",
+      "Led a team of five developers, overseeing task delegation, code reviews, mentoring and release coordination. Owned complex client projects, resolved technical blockers and met deadlines, coordinating requirements, priorities and delivery with the project manager and client coordinator. Built new YNAPS CMS modules, e-commerce features, dashboards, REST APIs, authentication, reporting and payment integrations. Optimized SQL queries and resolved production issues.",
     stack: ["PHP", "CodeIgniter", "Laravel", "MySQL", "JavaScript", "jQuery"],
   },
   {
@@ -46,7 +46,7 @@ export const experiences = [
     location: "Karachi, Pakistan",
     period: "Early career",
     description:
-      "Assisted with PHP, MySQL and frontend development on web projects. Supported functional testing, debugging and bug fixes.",
+      "Contributed to PHP and MySQL web development, frontend implementation, functional testing, debugging and bug fixes.",
     stack: ["PHP", "MySQL", "JavaScript", "HTML", "CSS"],
   },
 ];

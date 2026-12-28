@@ -1,4 +1,4 @@
-# Sajid Khan — Developer Portfolio
+# Sajid Khan — PHP Team Lead & Senior Laravel Developer
 
 [View portfolio](https://sajidkhan.vercel.app) · [Download latest résumé](public/Sajid_Khan_CV.pdf)
 
